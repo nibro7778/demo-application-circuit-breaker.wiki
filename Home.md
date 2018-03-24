@@ -9,3 +9,4 @@ This application provides you a basic understanding to implement circuit breaker
 **Circuit Breaker:** This class library contains an implementation of circuit breaker design pattern using Polly. This class library used by internal service
 
 **ExternalService:** External service is web API project. we will be going to call external service's web API from our MVC web application
+
